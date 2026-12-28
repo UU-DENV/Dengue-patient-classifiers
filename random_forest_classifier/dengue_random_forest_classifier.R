@@ -10,12 +10,18 @@ FEATURE_SET    <- "all"           # "panel": paper's selection rule, re-applied 
                                   #   (HP_SUB: BH p < 0.05, DF_DHF: p < 0.01, AP_RP: all proteins)
                                   # "all":   all proteins
 USE_COVARIATES <- FALSE           # add age, sex, day of fever (not valid for AP_RP)
+USE_CLINICAL_LABS <- FALSE        # add clinical and laboratory signs (DF_DHF only: not recorded for
+                                  #   subclinical cases): admission (D0) platelet count (log2) and
+                                  #   hematocrit, vascular leakage (0/1) and DENV RNAemia (-Ct)
+LAB_VARS <- c("Platelets_log2", "Hematocrit", "Vascular_leakage", "RNAemia")   # subset to change the set
 
 ## command-line override (for SLURM):  Rscript script.R DF_DHF [all|panel] [covs]
+##   add 'labs' after the feature set for the clinical labs, e.g.  Rscript script.R DF_DHF panel labs
 .args <- commandArgs(trailingOnly = TRUE)
 if (length(.args) >= 1) CLASSIFICATION_TYPE <- .args[1]
 if (length(.args) >= 2) FEATURE_SET         <- .args[2]
 if (length(.args) >= 3) USE_COVARIATES      <- tolower(.args[3]) %in% c("covs", "true", "1")
+if (length(.args) >= 3) USE_CLINICAL_LABS   <- "labs" %in% tolower(.args[-(1:2)])
 FEATURE_SET <- tolower(trimws(FEATURE_SET))
 if (!FEATURE_SET %in% c("all", "panel"))
   stop("FEATURE_SET must be 'all' or 'panel', got '", FEATURE_SET, "'")
@@ -29,9 +35,10 @@ N_CORES        <- as.integer(Sys.getenv("SLURM_CPUS_PER_TASK",          # outer 
                                         max(1, parallel::detectCores() - 1)))  # (always 1 on Windows)
 SEED           <- 2026
 
-LFQ_FILE      <- "20260120_LFQ_DENV_AP_RP.csv"
-COHORT_FILE   <- "cohort_data_dengue_latest.csv"
-OUTPUT_PREFIX <- paste0("RF_", CLASSIFICATION_TYPE, "_", FEATURE_SET, if (USE_COVARIATES) "_covs" else "")
+LFQ_FILE      <- "../../dengue_latest_versions/20260120_LFQ_DENV_AP_RP.csv"
+COHORT_FILE   <- "../../dengue_latest_versions/cohort_data_dengue_latest.csv"
+OUTPUT_PREFIX <- paste0("RF_", CLASSIFICATION_TYPE, "_", FEATURE_SET, if (USE_COVARIATES) "_covs" else "",
+                        if (USE_CLINICAL_LABS) "_labs" else "")
 OUT_DIR       <- "results_RF"
 BASE_SIZE     <- 40               # 40 + 19 in matches the v1 figures; use 14 + 7 in for screen
 FIG_IN        <- 19
@@ -64,7 +71,12 @@ load_task <- function(type) {
   lfq$Subject <- trimws(as.character(lfq$Subject))
   cohort <- read.csv(COHORT_FILE, sep = ";", colClasses = "character") %>%
     transmute(Subject = trimws(Subject), Age = as.numeric(Age),
-              male = as.integer(trimws(Sex) == "M"), DoF = parse_day_of_fever(Day_of_fever))
+              male = as.integer(trimws(Sex) == "M"), DoF = parse_day_of_fever(Day_of_fever),
+              plt_D0 = suppressWarnings(as.numeric(sub(",", ".", Platelet_count_D0, fixed = TRUE))),
+              hct_D0 = suppressWarnings(as.numeric(sub(",", ".", Hematocrit_D0, fixed = TRUE))),
+              leak   = ifelse(toupper(trimws(Vascular_leakage)) %in% c("Y", "YES", "1"), 1,
+                       ifelse(toupper(trimws(Vascular_leakage)) %in% c("N", "NO", "0"), 0, NA)),
+              ct     = suppressWarnings(as.numeric(sub(",", ".", Viral_load, fixed = TRUE))))   # Ct, as in the mixed model
   w <- lfq %>%
     filter(Group %in% spec$groups) %>%
     mutate(class = trimws(.data[[spec$col]])) %>%
@@ -75,7 +87,7 @@ load_task <- function(type) {
     left_join(cohort, by = "Subject")
 
   if (any(is.na(w$Age))) warning(sum(is.na(w$Age)), " samples have no cohort record")
-  genes <- setdiff(names(w), c("Subject", "Group", "class", "Age", "male", "DoF"))
+  genes <- setdiff(names(w), c("Subject", "Group", "class", "Age", "male", "DoF", "plt_D0", "hct_D0", "leak", "ct"))
   n_dof_na <- sum(is.na(w$DoF))
 
   if (type != "AP_RP" && n_dof_na)               # used by covariate models and the baseline
@@ -83,7 +95,11 @@ load_task <- function(type) {
   list(X = as.matrix(w[, genes]), y = factor(w$class, levels = spec$levels),
        id = w$Subject, levels = spec$levels,
        C = as.matrix(data.frame(Age = w$Age, male = w$male,
-                                DoF = ifelse(is.na(w$DoF), 0, w$DoF))))
+                                DoF = ifelse(is.na(w$DoF), 0, w$DoF))),
+       ## clinical/laboratory signs; platelets log2-transformed (right-skewed counts);
+       ## RNAemia = -Ct, so higher = more virus (lower Ct = more virus)
+       Clab = as.matrix(data.frame(Platelets_log2 = log2(w$plt_D0), Hematocrit = w$hct_D0,
+                                   Vascular_leakage = w$leak, RNAemia = -w$ct)[, LAB_VARS, drop = FALSE]))
 }
 
 ##PREPROCESSING
@@ -199,14 +215,20 @@ nested_lopo <- function(X, y, id, C = NULL, verbose = TRUE) {
 
 ##MAIN
 message("RANDOM FOREST | ", CLASSIFICATION_TYPE, " | features: ", FEATURE_SET,
-        " | covariates: ", USE_COVARIATES)
+        " | covariates: ", USE_COVARIATES, " | clinical labs: ", USE_CLINICAL_LABS)
 if (USE_COVARIATES && CLASSIFICATION_TYPE == "AP_RP")
   stop("Covariates are not meaningful for AP_RP: each patient contributes both phases, ",
        "and day of fever defines the phases.")
+if (USE_CLINICAL_LABS && CLASSIFICATION_TYPE != "DF_DHF")
+  stop("Clinical labs are only valid for DF_DHF: platelet count and hematocrit were not recorded ",
+       "for subclinical cases, and a patient's AP and RP samples share one admission value.")
 tk <- load_task(CLASSIFICATION_TYPE)
+if (USE_CLINICAL_LABS && anyNA(tk$Clab))
+  stop(sum(!complete.cases(tk$Clab)), " samples lack one or more clinical variables (", paste(LAB_VARS, collapse = ", "), ")")
 
 X <- tk$X; y <- tk$y; id <- tk$id; L <- tk$levels
 C <- if (USE_COVARIATES) tk$C else NULL
+if (USE_CLINICAL_LABS) C <- cbind(C, tk$Clab)    # labs appended after any covariates
 message(length(unique(id)), " patients, ", nrow(X), " samples, ", ncol(X), " proteins; ",
         paste(names(table(y)), table(y), sep = " = ", collapse = ", "))
 
@@ -243,6 +265,12 @@ if (CLASSIFICATION_TYPE != "AP_RP") {             # baseline for the supplementa
   p_cov <- cov_only_lopo(tk$C, y, id)
   write.csv(data.frame(patient = id, sample_class = y, p_LOPO = p_cov),
             file.path(OUT_DIR, paste0(CLASSIFICATION_TYPE, "_covariates_only_lopo_predictions.csv")),
+            row.names = FALSE)
+}
+if (USE_CLINICAL_LABS) {                          # labs-only baseline for the supplementary figure
+  p_lab <- cov_only_lopo(tk$Clab, y, id)
+  write.csv(data.frame(patient = id, sample_class = y, p_LOPO = p_lab),
+            file.path(OUT_DIR, paste0(CLASSIFICATION_TYPE, "_labs_only_lopo_predictions.csv")),
             row.names = FALSE)
 }
 
@@ -312,7 +340,7 @@ p_roc <- ggplot(curves, aes(FPR, TPR, colour = Method, linetype = Method)) +
   theme(legend.position = "none", plot.margin = ggplot2::margin(10, BASE_SIZE, 10, 10))
 save_fig(p_roc, "roc")
 
-top <- head(filter(imp, !Feature %in% c("Age", "male", "DoF")), 20)   # proteins only
+top <- head(filter(imp, !Feature %in% c("Age", "male", "DoF", colnames(tk$Clab))), 20)   # proteins only
 top$Feature <- factor(top$Feature, rev(top$Feature))
 p_imp <- ggplot(top, aes(Feature, MeanDecreaseGini, fill = MeanDecreaseGini)) + geom_col() + coord_flip() +
   scale_fill_viridis_c(option = "plasma", begin = 0.05, end = 0.85, direction = -1,
