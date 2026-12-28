@@ -1,4 +1,4 @@
-###Dengue-patient-classifiers
+# Dengue-patient-classifiers
 
 This repository contains the codes used to analyze whether plasma peptide quantities can be used to classify dengue patients into various disease states and is linked to the medRXIV preprint
 
@@ -20,7 +20,7 @@ the classification task and SHAP calculations to inform what the model is learni
 
 b) Logistic regression with elastic net: This uses a logistic regression classifier with an elastic net regularization to make decisions about the patient's disease state based on their plasma LFQ values. Also uses Mean GINI coefficient to determine which genes contribute most significantly to the classification task and SHAP calculations to inform what the model is learning.
 
-##SOFTWARE DEPENDENCIES & OPERATING SYSTEMS
+# Software dependencies & operating systems
 
 ```
 1) Operating system/s: Windows 11, Red Hat Enterprise Linux
@@ -32,7 +32,7 @@ b) Logistic regression with elastic net: This uses a logistic regression classif
 4) Anaconda version 25.7.0
 ```
 
-#R-Package versions
+# R-Package versions
 ```
 1) dplyr version 1.2.1
 
@@ -58,13 +58,13 @@ b) Logistic regression with elastic net: This uses a logistic regression classif
 
 12) variancePartition 1.40.2
 ```
-##CODE TESTING & HARDWARE REQUIREMENTS
+# Code testing & hardware requirements
 
 The codes have been tested on Windows 11 (x86 64-bit) and Red Hat Enterprise Linux (RHEL).
 
 No non-standard hardware are required.
 
-##INSTALLATION GUIDE
+# Installation guide
 
 #Downloading and installing R & RStudio
 
@@ -101,7 +101,7 @@ pak::lockfile_install("pkg.lock")
 
 ~10 minutes
 
-##DEMO/INSTRUCTIONS FOR USE/REPRODUCTION INSTRUCTIONS
+## Demo/instructions for use/reproduction 
 
 #Instructions to run on data
 
