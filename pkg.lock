@@ -1,0 +1,6563 @@
+{
+  "lockfile_version": 1,
+  "os": "Windows 11 x64 (build 26200)",
+  "r_version": "R version 4.5.1 (2025-06-13 ucrt)",
+  "platform": "x86_64-w64-mingw32",
+  "packages": [
+    {
+      "ref": "dplyr",
+      "package": "dplyr",
+      "version": "1.2.1",
+      "type": "standard",
+      "direct": true,
+      "binary": true,
+      "dependencies": ["cli", "generics", "glue", "lifecycle", "magrittr", "pillar", "R6", "rlang", "tibble", "tidyselect", "vctrs"],
+      "deps": [
+        {
+          "ref": "broom",
+          "type": "suggests",
+          "package": "broom",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": ">=",
+          "version": "3.6.2"
+        },
+        {
+          "ref": "covr",
+          "type": "suggests",
+          "package": "covr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "DBI",
+          "type": "suggests",
+          "package": "DBI",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "dbplyr",
+          "type": "suggests",
+          "package": "dbplyr",
+          "op": ">=",
+          "version": "2.2.1"
+        },
+        {
+          "ref": "generics",
+          "type": "imports",
+          "package": "generics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "ggplot2",
+          "type": "suggests",
+          "package": "ggplot2",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "glue",
+          "type": "imports",
+          "package": "glue",
+          "op": ">=",
+          "version": "1.3.2"
+        },
+        {
+          "ref": "knitr",
+          "type": "suggests",
+          "package": "knitr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Lahman",
+          "type": "suggests",
+          "package": "Lahman",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": ">=",
+          "version": "1.0.5"
+        },
+        {
+          "ref": "lobstr",
+          "type": "suggests",
+          "package": "lobstr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "magrittr",
+          "type": "imports",
+          "package": "magrittr",
+          "op": ">=",
+          "version": "1.5"
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "nycflights13",
+          "type": "suggests",
+          "package": "nycflights13",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "pillar",
+          "type": "imports",
+          "package": "pillar",
+          "op": ">=",
+          "version": "1.9.0"
+        },
+        {
+          "ref": "purrr",
+          "type": "suggests",
+          "package": "purrr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1.0"
+        },
+        {
+          "ref": "R6",
+          "type": "imports",
+          "package": "R6",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.1.7"
+        },
+        {
+          "ref": "rmarkdown",
+          "type": "suggests",
+          "package": "rmarkdown",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "RSQLite",
+          "type": "suggests",
+          "package": "RSQLite",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stringi",
+          "type": "suggests",
+          "package": "stringi",
+          "op": ">=",
+          "version": "1.7.6"
+        },
+        {
+          "ref": "testthat",
+          "type": "suggests",
+          "package": "testthat",
+          "op": ">=",
+          "version": "3.1.5"
+        },
+        {
+          "ref": "tibble",
+          "type": "imports",
+          "package": "tibble",
+          "op": ">=",
+          "version": "3.2.0"
+        },
+        {
+          "ref": "tidyr",
+          "type": "suggests",
+          "package": "tidyr",
+          "op": ">=",
+          "version": "1.3.0"
+        },
+        {
+          "ref": "tidyselect",
+          "type": "imports",
+          "package": "tidyselect",
+          "op": ">=",
+          "version": "1.2.0"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "vctrs",
+          "type": "imports",
+          "package": "vctrs",
+          "op": ">=",
+          "version": "0.7.1"
+        },
+        {
+          "ref": "withr",
+          "type": "suggests",
+          "package": "withr",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "standard",
+        "RemotePkgRef": "dplyr",
+        "RemoteRef": "dplyr",
+        "RemoteRepos": "https://cran.rstudio.com",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.2.1"
+      },
+      "sources": ["https://cran.rstudio.com/bin/windows/contrib/4.5/dplyr_1.2.1.zip"],
+      "target": "bin/windows/contrib/4.5/dplyr_1.2.1.zip",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "4.5",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-05-11 23:12:04 UTC; windows",
+      "directpkg": true,
+      "license": "MIT + file LICENSE",
+      "sha256": "91f782074ca7fe8ec29c387b10a78967f059b80d6f343d6d42e088fb3f43c930",
+      "filesize": 1621350,
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": ""
+    },
+    {
+      "ref": "rlang",
+      "package": "rlang",
+      "version": "1.3.0",
+      "type": "standard",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "cli",
+          "type": "suggests",
+          "package": "cli",
+          "op": ">=",
+          "version": "3.1.0"
+        },
+        {
+          "ref": "covr",
+          "type": "suggests",
+          "package": "covr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "crayon",
+          "type": "suggests",
+          "package": "crayon",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "desc",
+          "type": "suggests",
+          "package": "desc",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "fs",
+          "type": "suggests",
+          "package": "fs",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "glue",
+          "type": "suggests",
+          "package": "glue",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "knitr",
+          "type": "suggests",
+          "package": "knitr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "magrittr",
+          "type": "suggests",
+          "package": "magrittr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "suggests",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "pillar",
+          "type": "suggests",
+          "package": "pillar",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "pkgload",
+          "type": "suggests",
+          "package": "pkgload",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.0.0"
+        },
+        {
+          "ref": "rmarkdown",
+          "type": "suggests",
+          "package": "rmarkdown",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "suggests",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "testthat",
+          "type": "suggests",
+          "package": "testthat",
+          "op": ">=",
+          "version": "3.3.2"
+        },
+        {
+          "ref": "tibble",
+          "type": "suggests",
+          "package": "tibble",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "usethis",
+          "type": "suggests",
+          "package": "usethis",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "vctrs",
+          "type": "suggests",
+          "package": "vctrs",
+          "op": ">=",
+          "version": "0.2.3"
+        },
+        {
+          "ref": "winch",
+          "type": "enhances",
+          "package": "winch",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "withr",
+          "type": "suggests",
+          "package": "withr",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "standard",
+        "RemotePkgRef": "rlang",
+        "RemoteRef": "rlang",
+        "RemoteRepos": "https://cran.rstudio.com",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.3.0"
+      },
+      "sources": ["https://cran.rstudio.com/bin/windows/contrib/4.5/rlang_1.3.0.zip"],
+      "target": "bin/windows/contrib/4.5/rlang_1.3.0.zip",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "4.5",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-07-05 23:50:54 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "sha256": "6dd44f6c74899eb0e73c4378ab3899c61be3286dc0d9118e31f8588d25110b90",
+      "filesize": 1650410,
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": ""
+    },
+    {
+      "ref": "vctrs",
+      "package": "vctrs",
+      "version": "0.7.3",
+      "type": "standard",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "glue", "lifecycle", "rlang"],
+      "deps": [
+        {
+          "ref": "bit64",
+          "type": "suggests",
+          "package": "bit64",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": ">=",
+          "version": "3.4.0"
+        },
+        {
+          "ref": "covr",
+          "type": "suggests",
+          "package": "covr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "crayon",
+          "type": "suggests",
+          "package": "crayon",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "dplyr",
+          "type": "suggests",
+          "package": "dplyr",
+          "op": ">=",
+          "version": "0.8.5"
+        },
+        {
+          "ref": "generics",
+          "type": "suggests",
+          "package": "generics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "glue",
+          "type": "imports",
+          "package": "glue",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "knitr",
+          "type": "suggests",
+          "package": "knitr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": ">=",
+          "version": "1.0.3"
+        },
+        {
+          "ref": "pillar",
+          "type": "suggests",
+          "package": "pillar",
+          "op": ">=",
+          "version": "1.4.4"
+        },
+        {
+          "ref": "pkgdown",
+          "type": "suggests",
+          "package": "pkgdown",
+          "op": ">=",
+          "version": "2.0.1"
+        },
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.0.0"
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.1.7"
+        },
+        {
+          "ref": "rmarkdown",
+          "type": "suggests",
+          "package": "rmarkdown",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "testthat",
+          "type": "suggests",
+          "package": "testthat",
+          "op": ">=",
+          "version": "3.0.0"
+        },
+        {
+          "ref": "tibble",
+          "type": "suggests",
+          "package": "tibble",
+          "op": ">=",
+          "version": "3.1.3"
+        },
+        {
+          "ref": "waldo",
+          "type": "suggests",
+          "package": "waldo",
+          "op": ">=",
+          "version": "0.2.0"
+        },
+        {
+          "ref": "withr",
+          "type": "suggests",
+          "package": "withr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "xml2",
+          "type": "suggests",
+          "package": "xml2",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "zeallot",
+          "type": "suggests",
+          "package": "zeallot",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "standard",
+        "RemotePkgRef": "vctrs",
+        "RemoteRef": "vctrs",
+        "RemoteRepos": "https://cran.rstudio.com",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "0.7.3"
+      },
+      "sources": ["https://cran.rstudio.com/bin/windows/contrib/4.5/vctrs_0.7.3.zip"],
+      "target": "bin/windows/contrib/4.5/vctrs_0.7.3.zip",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "4.5",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-05-14 17:49:58 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "sha256": "cc5a5217fc9f2ad5aface2c8e367097c586972e87e46c430808a1773a36e678d",
+      "filesize": 1919754,
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": ""
+    },
+    {
+      "ref": "lme4",
+      "package": "lme4",
+      "version": "2.1-0",
+      "type": "standard",
+      "direct": true,
+      "binary": true,
+      "dependencies": ["boot", "lattice", "MASS", "Matrix", "minqa", "nlme", "nloptr", "Rdpack", "reformulas"],
+      "deps": [
+        {
+          "ref": "boot",
+          "type": "imports",
+          "package": "boot",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "car",
+          "type": "suggests",
+          "package": "car",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "dfoptim",
+          "type": "suggests",
+          "package": "dfoptim",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "DHARMa",
+          "type": "suggests",
+          "package": "DHARMa",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "future.apply",
+          "type": "suggests",
+          "package": "future.apply",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "gamm4",
+          "type": "suggests",
+          "package": "gamm4",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "ggplot2",
+          "type": "suggests",
+          "package": "ggplot2",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "glmmTMB",
+          "type": "suggests",
+          "package": "glmmTMB",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grid",
+          "type": "imports",
+          "package": "grid",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "gridExtra",
+          "type": "suggests",
+          "package": "gridExtra",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "HSAUR3",
+          "type": "suggests",
+          "package": "HSAUR3",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "knitr",
+          "type": "suggests",
+          "package": "knitr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lattice",
+          "type": "imports",
+          "package": "lattice",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "MASS",
+          "type": "imports",
+          "package": "MASS",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Matrix",
+          "type": "depends",
+          "package": "Matrix",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Matrix",
+          "type": "linkingto",
+          "package": "Matrix",
+          "op": ">=",
+          "version": "1.5-0"
+        },
+        {
+          "ref": "MEMSS",
+          "type": "suggests",
+          "package": "MEMSS",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "merDeriv",
+          "type": "suggests",
+          "package": "merDeriv",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "depends",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "mgcv",
+          "type": "suggests",
+          "package": "mgcv",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "minqa",
+          "type": "imports",
+          "package": "minqa",
+          "op": ">=",
+          "version": "1.1.15"
+        },
+        {
+          "ref": "mlmRev",
+          "type": "suggests",
+          "package": "mlmRev",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "nlme",
+          "type": "imports",
+          "package": "nlme",
+          "op": ">=",
+          "version": "3.1-123"
+        },
+        {
+          "ref": "nloptr",
+          "type": "imports",
+          "package": "nloptr",
+          "op": ">=",
+          "version": "1.0.4"
+        },
+        {
+          "ref": "numDeriv",
+          "type": "suggests",
+          "package": "numDeriv",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "optimx",
+          "type": "suggests",
+          "package": "optimx",
+          "op": ">=",
+          "version": "2013.8.6"
+        },
+        {
+          "ref": "parallel",
+          "type": "imports",
+          "package": "parallel",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "pbkrtest",
+          "type": "suggests",
+          "package": "pbkrtest",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "performance",
+          "type": "suggests",
+          "package": "performance",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.6"
+        },
+        {
+          "ref": "Rcpp",
+          "type": "linkingto",
+          "package": "Rcpp",
+          "op": ">=",
+          "version": "1.1.1-1.1"
+        },
+        {
+          "ref": "RcppEigen",
+          "type": "linkingto",
+          "package": "RcppEigen",
+          "op": ">=",
+          "version": "0.3.3.9.4"
+        },
+        {
+          "ref": "Rdpack",
+          "type": "imports",
+          "package": "Rdpack",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "reformulas",
+          "type": "imports",
+          "package": "reformulas",
+          "op": ">=",
+          "version": "0.4.3.1"
+        },
+        {
+          "ref": "rmarkdown",
+          "type": "suggests",
+          "package": "rmarkdown",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rr2",
+          "type": "suggests",
+          "package": "rr2",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "see",
+          "type": "suggests",
+          "package": "see",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "semEff",
+          "type": "suggests",
+          "package": "semEff",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "splines",
+          "type": "imports",
+          "package": "splines",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "statmod",
+          "type": "suggests",
+          "package": "statmod",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "depends",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "testthat",
+          "type": "suggests",
+          "package": "testthat",
+          "op": ">=",
+          "version": "0.8.1"
+        },
+        {
+          "ref": "tibble",
+          "type": "suggests",
+          "package": "tibble",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "standard",
+        "RemotePkgRef": "lme4",
+        "RemoteRef": "lme4",
+        "RemoteRepos": "https://cran.rstudio.com",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "2.1-0"
+      },
+      "sources": ["https://cran.rstudio.com/bin/windows/contrib/4.5/lme4_2.1-0.zip"],
+      "target": "bin/windows/contrib/4.5/lme4_2.1-0.zip",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "4.5",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-25 22:00:53 UTC; windows",
+      "directpkg": true,
+      "license": "GPL (>= 2)",
+      "sha256": "e8cbb1361d1cd1dfb6decc896d500bbc2e0a45883461f32282cd66f1390f5303",
+      "filesize": 6089324,
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": ""
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/cli",
+      "package": "cli",
+      "version": "3.6.5",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.4"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/cli",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "3.6.5"
+      },
+      "sources": [],
+      "target": "src/contrib/cli_3.6.5.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.1",
+      "built": "R 4.5.1; x86_64-w64-mingw32; 2025-10-29 01:42:42 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/generics",
+      "package": "generics",
+      "version": "0.1.4",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.6"
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/generics",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.1.4"
+      },
+      "sources": [],
+      "target": "src/contrib/generics_0.1.4.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 00:30:56 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/glue",
+      "package": "glue",
+      "version": "1.8.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.6"
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/glue",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.8.0"
+      },
+      "sources": [],
+      "target": "src/contrib/glue_1.8.0.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:30:56 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/lifecycle",
+      "package": "lifecycle",
+      "version": "1.0.5",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "rlang"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.6"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": ">=",
+          "version": "3.4.0"
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.1.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/lifecycle",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.0.5"
+      },
+      "sources": [],
+      "target": "src/contrib/lifecycle_1.0.5.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-15 23:43:01 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/magrittr",
+      "package": "magrittr",
+      "version": "2.0.4",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.4.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/magrittr",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "2.0.4"
+      },
+      "sources": [],
+      "target": "src/contrib/magrittr_2.0.4.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.1",
+      "built": "R 4.5.1; x86_64-w64-mingw32; 2025-10-29 01:42:45 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/pillar",
+      "package": "pillar",
+      "version": "1.11.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "glue", "lifecycle", "rlang", "utf8", "vctrs"],
+      "deps": [
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": ">=",
+          "version": "2.3.0"
+        },
+        {
+          "ref": "glue",
+          "type": "imports",
+          "package": "glue",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.0.2"
+        },
+        {
+          "ref": "utf8",
+          "type": "imports",
+          "package": "utf8",
+          "op": ">=",
+          "version": "1.1.0"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "vctrs",
+          "type": "imports",
+          "package": "vctrs",
+          "op": ">=",
+          "version": "0.5.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/pillar",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.11.1"
+      },
+      "sources": [],
+      "target": "src/contrib/pillar_1.11.1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 02:01:36 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/pkgconfig",
+      "package": "pkgconfig",
+      "version": "2.0.3",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/pkgconfig",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "2.0.3"
+      },
+      "sources": [],
+      "target": "src/contrib/pkgconfig_2.0.3.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 00:30:56 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/R6",
+      "package": "R6",
+      "version": "2.6.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.6"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/R6",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "2.6.1"
+      },
+      "sources": [],
+      "target": "src/contrib/R6_2.6.1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 00:30:56 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/tibble",
+      "package": "tibble",
+      "version": "3.3.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "lifecycle", "magrittr", "pillar", "pkgconfig", "rlang", "vctrs"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.4.0"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": ">=",
+          "version": "1.0.0"
+        },
+        {
+          "ref": "magrittr",
+          "type": "imports",
+          "package": "magrittr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "pillar",
+          "type": "imports",
+          "package": "pillar",
+          "op": ">=",
+          "version": "1.8.1"
+        },
+        {
+          "ref": "pkgconfig",
+          "type": "imports",
+          "package": "pkgconfig",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.0.2"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "vctrs",
+          "type": "imports",
+          "package": "vctrs",
+          "op": ">=",
+          "version": "0.5.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/tibble",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "3.3.0"
+      },
+      "sources": [],
+      "target": "src/contrib/tibble_3.3.0.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.1",
+      "built": "R 4.5.1; x86_64-w64-mingw32; 2025-10-29 03:25:30 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/tidyselect",
+      "package": "tidyselect",
+      "version": "1.2.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "glue", "lifecycle", "rlang", "vctrs", "withr"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.4"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": ">=",
+          "version": "3.3.0"
+        },
+        {
+          "ref": "glue",
+          "type": "imports",
+          "package": "glue",
+          "op": ">=",
+          "version": "1.3.0"
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": ">=",
+          "version": "1.0.3"
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.0.4"
+        },
+        {
+          "ref": "vctrs",
+          "type": "imports",
+          "package": "vctrs",
+          "op": ">=",
+          "version": "0.5.2"
+        },
+        {
+          "ref": "withr",
+          "type": "imports",
+          "package": "withr",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/tidyselect",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.2.1"
+      },
+      "sources": [],
+      "target": "src/contrib/tidyselect_1.2.1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 02:01:37 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/utf8",
+      "package": "utf8",
+      "version": "1.2.6",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.10"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/utf8",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.2.6"
+      },
+      "sources": [],
+      "target": "src/contrib/utf8_1.2.6.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:30:56 UTC; windows",
+      "directpkg": false,
+      "license": "Apache License (== 2.0) | file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/withr",
+      "package": "withr",
+      "version": "3.0.3",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.6.0"
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grDevices",
+          "type": "imports",
+          "package": "grDevices",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/withr",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "3.0.3"
+      },
+      "sources": [],
+      "target": "src/contrib/withr_3.0.3.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-15 22:47:17 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/purrr",
+      "package": "purrr",
+      "version": "1.2.2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "lifecycle", "magrittr", "rlang", "vctrs"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": ">=",
+          "version": "3.6.1"
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": ">=",
+          "version": "1.0.3"
+        },
+        {
+          "ref": "magrittr",
+          "type": "imports",
+          "package": "magrittr",
+          "op": ">=",
+          "version": "1.5.0"
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.1.1"
+        },
+        {
+          "ref": "vctrs",
+          "type": "imports",
+          "package": "vctrs",
+          "op": ">=",
+          "version": "0.6.3"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/purrr",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.2.2"
+      },
+      "sources": [],
+      "target": "src/contrib/purrr_1.2.2.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-28 15:02:02 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/stringi",
+      "package": "stringi",
+      "version": "1.8.9",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.4"
+        },
+        {
+          "ref": "tools",
+          "type": "imports",
+          "package": "tools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/stringi",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.8.9"
+      },
+      "sources": [],
+      "target": "src/contrib/stringi_1.8.9.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-08-05 08:56:58 UTC; windows",
+      "directpkg": false,
+      "license": "file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": "ICU4C (>= 61, optional)"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/stringr",
+      "package": "stringr",
+      "version": "1.6.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "glue", "lifecycle", "magrittr", "rlang", "stringi", "vctrs"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1.0"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "glue",
+          "type": "imports",
+          "package": "glue",
+          "op": ">=",
+          "version": "1.6.1"
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": ">=",
+          "version": "1.0.3"
+        },
+        {
+          "ref": "magrittr",
+          "type": "imports",
+          "package": "magrittr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.0.0"
+        },
+        {
+          "ref": "stringi",
+          "type": "imports",
+          "package": "stringi",
+          "op": ">=",
+          "version": "1.5.3"
+        },
+        {
+          "ref": "vctrs",
+          "type": "imports",
+          "package": "vctrs",
+          "op": ">=",
+          "version": "0.4.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/stringr",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.6.0"
+      },
+      "sources": [],
+      "target": "src/contrib/stringr_1.6.0.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.1",
+      "built": "R 4.5.1; ; 2025-11-07 12:59:00 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/tidyr",
+      "package": "tidyr",
+      "version": "1.3.2",
+      "type": "installed",
+      "direct": true,
+      "binary": true,
+      "dependencies": ["cli", "dplyr", "glue", "lifecycle", "magrittr", "purrr", "rlang", "stringr", "tibble", "tidyselect", "vctrs"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1.0"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": ">=",
+          "version": "3.4.1"
+        },
+        {
+          "ref": "dplyr",
+          "type": "imports",
+          "package": "dplyr",
+          "op": ">=",
+          "version": "1.1.0"
+        },
+        {
+          "ref": "glue",
+          "type": "imports",
+          "package": "glue",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": ">=",
+          "version": "1.0.3"
+        },
+        {
+          "ref": "magrittr",
+          "type": "imports",
+          "package": "magrittr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "purrr",
+          "type": "imports",
+          "package": "purrr",
+          "op": ">=",
+          "version": "1.0.1"
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.1.1"
+        },
+        {
+          "ref": "stringr",
+          "type": "imports",
+          "package": "stringr",
+          "op": ">=",
+          "version": "1.5.0"
+        },
+        {
+          "ref": "tibble",
+          "type": "imports",
+          "package": "tibble",
+          "op": ">=",
+          "version": "2.1.1"
+        },
+        {
+          "ref": "tidyselect",
+          "type": "imports",
+          "package": "tidyselect",
+          "op": ">=",
+          "version": "1.2.1"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "vctrs",
+          "type": "imports",
+          "package": "vctrs",
+          "op": ">=",
+          "version": "0.5.2"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/tidyr",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.3.2"
+      },
+      "sources": [],
+      "target": "src/contrib/tidyr_1.3.2.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-28 16:29:30 UTC; windows",
+      "directpkg": true,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/farver",
+      "package": "farver",
+      "version": "2.1.2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/farver",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "2.1.2"
+      },
+      "sources": [],
+      "target": "src/contrib/farver_2.1.2.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:30:57 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/ggplot2",
+      "package": "ggplot2",
+      "version": "4.0.3",
+      "type": "installed",
+      "direct": true,
+      "binary": true,
+      "dependencies": ["cli", "gtable", "isoband", "lifecycle", "rlang", "S7", "scales", "vctrs", "withr"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grDevices",
+          "type": "imports",
+          "package": "grDevices",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grid",
+          "type": "imports",
+          "package": "grid",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "gtable",
+          "type": "imports",
+          "package": "gtable",
+          "op": ">=",
+          "version": "0.3.6"
+        },
+        {
+          "ref": "isoband",
+          "type": "imports",
+          "package": "isoband",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": ">",
+          "version": "1.0.1"
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.1.0"
+        },
+        {
+          "ref": "S7",
+          "type": "imports",
+          "package": "S7",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "scales",
+          "type": "imports",
+          "package": "scales",
+          "op": ">=",
+          "version": "1.4.0"
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "vctrs",
+          "type": "imports",
+          "package": "vctrs",
+          "op": ">=",
+          "version": "0.6.0"
+        },
+        {
+          "ref": "withr",
+          "type": "imports",
+          "package": "withr",
+          "op": ">=",
+          "version": "2.5.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/ggplot2",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "4.0.3"
+      },
+      "sources": [],
+      "target": "src/contrib/ggplot2_4.0.3.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-11-06 20:04:54 UTC; windows",
+      "directpkg": true,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/gtable",
+      "package": "gtable",
+      "version": "0.3.6",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "glue", "lifecycle", "rlang"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.0"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "glue",
+          "type": "imports",
+          "package": "glue",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grid",
+          "type": "imports",
+          "package": "grid",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.1.0"
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/gtable",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.3.6"
+      },
+      "sources": [],
+      "target": "src/contrib/gtable_0.3.6.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 01:52:20 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/isoband",
+      "package": "isoband",
+      "version": "0.3.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "rlang"],
+      "deps": [
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grid",
+          "type": "imports",
+          "package": "grid",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/isoband",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "0.3.0"
+      },
+      "sources": [],
+      "target": "src/contrib/isoband_0.3.0.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-15 23:43:01 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/labeling",
+      "package": "labeling",
+      "version": "0.4.3",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/labeling",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.4.3"
+      },
+      "sources": [],
+      "target": "src/contrib/labeling_0.4.3.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 00:30:56 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE | Unlimited",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/RColorBrewer",
+      "package": "RColorBrewer",
+      "version": "1.1-3",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.0.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/RColorBrewer",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.1-3"
+      },
+      "sources": [],
+      "target": "src/contrib/RColorBrewer_1.1-3.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 00:30:56 UTC; windows",
+      "directpkg": false,
+      "license": "Apache License 2.0",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/S7",
+      "package": "S7",
+      "version": "0.2.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.5.0"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/S7",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "0.2.0"
+      },
+      "sources": [],
+      "target": "src/contrib/S7_0.2.0.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:30:56 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/scales",
+      "package": "scales",
+      "version": "1.4.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["cli", "farver", "glue", "labeling", "lifecycle", "R6", "RColorBrewer", "rlang", "viridisLite"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1"
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "farver",
+          "type": "imports",
+          "package": "farver",
+          "op": ">=",
+          "version": "2.0.3"
+        },
+        {
+          "ref": "glue",
+          "type": "imports",
+          "package": "glue",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "labeling",
+          "type": "imports",
+          "package": "labeling",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R6",
+          "type": "imports",
+          "package": "R6",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "RColorBrewer",
+          "type": "imports",
+          "package": "RColorBrewer",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.1.0"
+        },
+        {
+          "ref": "viridisLite",
+          "type": "imports",
+          "package": "viridisLite",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/scales",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.4.0"
+      },
+      "sources": [],
+      "target": "src/contrib/scales_1.4.0.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 01:52:20 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/viridisLite",
+      "package": "viridisLite",
+      "version": "0.4.3",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.10"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/viridisLite",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.4.3"
+      },
+      "sources": [],
+      "target": "src/contrib/viridisLite_0.4.3.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-15 22:47:19 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/pROC",
+      "package": "pROC",
+      "version": "1.19.1",
+      "type": "installed",
+      "direct": true,
+      "binary": true,
+      "dependencies": ["Rcpp"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.14"
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Rcpp",
+          "type": "imports",
+          "package": "Rcpp",
+          "op": ">=",
+          "version": "0.11.1"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/pROC",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.19.1"
+      },
+      "sources": [],
+      "target": "src/contrib/pROC_1.19.1.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-11-06 18:04:49 UTC; windows",
+      "directpkg": true,
+      "license": "GPL (>= 3)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/Rcpp",
+      "package": "Rcpp",
+      "version": "1.1.2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.5.0"
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/Rcpp",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.1.2"
+      },
+      "sources": [],
+      "target": "src/contrib/Rcpp_1.1.2.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:47:18 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/codetools",
+      "package": "codetools",
+      "version": "0.2-20",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.1"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/codetools",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.2-20"
+      },
+      "sources": [],
+      "target": "src/contrib/codetools_0.2-20.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.1",
+      "built": "R 4.5.1; ; 2025-06-13 07:58:11 UTC; windows",
+      "directpkg": false,
+      "license": "GPL",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/foreach",
+      "package": "foreach",
+      "version": "1.5.2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["codetools", "iterators"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.5.0"
+        },
+        {
+          "ref": "codetools",
+          "type": "imports",
+          "package": "codetools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "iterators",
+          "type": "imports",
+          "package": "iterators",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/foreach",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.5.2"
+      },
+      "sources": [],
+      "target": "src/contrib/foreach_1.5.2.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 01:45:50 UTC; windows",
+      "directpkg": false,
+      "license": "Apache License (== 2.0)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/glmnet",
+      "package": "glmnet",
+      "version": "5.2",
+      "type": "installed",
+      "direct": true,
+      "binary": true,
+      "dependencies": ["Matrix", "foreach", "shape", "survival", "Rcpp"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.6.0"
+        },
+        {
+          "ref": "Matrix",
+          "type": "depends",
+          "package": "Matrix",
+          "op": ">=",
+          "version": "1.0-6"
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "foreach",
+          "type": "imports",
+          "package": "foreach",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "shape",
+          "type": "imports",
+          "package": "shape",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "survival",
+          "type": "imports",
+          "package": "survival",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Rcpp",
+          "type": "imports",
+          "package": "Rcpp",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/glmnet",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "5.2"
+      },
+      "sources": [],
+      "target": "src/contrib/glmnet_5.2.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-11-06 20:04:54 UTC; windows",
+      "directpkg": true,
+      "license": "GPL-2",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": "C++17"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/iterators",
+      "package": "iterators",
+      "version": "1.0.14",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.5.0"
+        },
+        {
+          "ref": "utils",
+          "type": "depends",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/iterators",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.0.14"
+      },
+      "sources": [],
+      "target": "src/contrib/iterators_1.0.14.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 00:30:56 UTC; windows",
+      "directpkg": false,
+      "license": "Apache License (== 2.0)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/lattice",
+      "package": "lattice",
+      "version": "0.22-7",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.0.0"
+        },
+        {
+          "ref": "grid",
+          "type": "imports",
+          "package": "grid",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grDevices",
+          "type": "imports",
+          "package": "grDevices",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/lattice",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "0.22-7"
+      },
+      "sources": [],
+      "target": "src/contrib/lattice_0.22-7.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.1",
+      "built": "R 4.5.1; x86_64-w64-mingw32; 2025-06-13 07:52:16 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/Matrix",
+      "package": "Matrix",
+      "version": "1.7-3",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["lattice"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.4"
+        },
+        {
+          "ref": "methods",
+          "type": "depends",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grDevices",
+          "type": "imports",
+          "package": "grDevices",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grid",
+          "type": "imports",
+          "package": "grid",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lattice",
+          "type": "imports",
+          "package": "lattice",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/Matrix",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.7-3"
+      },
+      "sources": [],
+      "target": "src/contrib/Matrix_1.7-3.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.1",
+      "built": "R 4.5.1; x86_64-w64-mingw32; 2025-06-13 07:52:27 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 2) | file LICENCE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/shape",
+      "package": "shape",
+      "version": "1.4.6.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.01"
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grDevices",
+          "type": "imports",
+          "package": "grDevices",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/shape",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.4.6.1"
+      },
+      "sources": [],
+      "target": "src/contrib/shape_1.4.6.1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 00:31:21 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 3)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/survival",
+      "package": "survival",
+      "version": "3.8-12",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["Matrix"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1.0"
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Matrix",
+          "type": "imports",
+          "package": "Matrix",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "splines",
+          "type": "imports",
+          "package": "splines",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/survival",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "3.8-12"
+      },
+      "sources": [],
+      "target": "src/contrib/survival_3.8-12.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-16 00:13:09 UTC; windows",
+      "directpkg": false,
+      "license": "LGPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/gridExtra",
+      "package": "gridExtra",
+      "version": "2.3.1",
+      "type": "installed",
+      "direct": true,
+      "binary": true,
+      "dependencies": ["gtable"],
+      "deps": [
+        {
+          "ref": "gtable",
+          "type": "imports",
+          "package": "gtable",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grid",
+          "type": "imports",
+          "package": "grid",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grDevices",
+          "type": "imports",
+          "package": "grDevices",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/gridExtra",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "2.3.1"
+      },
+      "sources": [],
+      "target": "src/contrib/gridExtra_2.3.1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-11-06 20:04:51 UTC; windows",
+      "directpkg": true,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/randomForest",
+      "package": "randomForest",
+      "version": "4.7-1.2",
+      "type": "installed",
+      "direct": true,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1.0"
+        },
+        {
+          "ref": "stats",
+          "type": "depends",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/randomForest",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "4.7-1.2"
+      },
+      "sources": [],
+      "target": "src/contrib/randomForest_4.7-1.2.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-11-06 18:03:50 UTC; windows",
+      "directpkg": true,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/backports",
+      "package": "backports",
+      "version": "1.5.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.0.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/backports",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.5.1"
+      },
+      "sources": [],
+      "target": "src/contrib/backports_1.5.1.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-04-11 23:53:41 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-2 | GPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/broom",
+      "package": "broom",
+      "version": "1.0.13",
+      "type": "installed",
+      "direct": true,
+      "binary": true,
+      "dependencies": ["backports", "cli", "dplyr", "generics", "glue", "lifecycle", "purrr", "rlang", "stringr", "tibble", "tidyr"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1"
+        },
+        {
+          "ref": "backports",
+          "type": "imports",
+          "package": "backports",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "cli",
+          "type": "imports",
+          "package": "cli",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "dplyr",
+          "type": "imports",
+          "package": "dplyr",
+          "op": ">=",
+          "version": "1.0.0"
+        },
+        {
+          "ref": "generics",
+          "type": "imports",
+          "package": "generics",
+          "op": ">=",
+          "version": "0.0.2"
+        },
+        {
+          "ref": "glue",
+          "type": "imports",
+          "package": "glue",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lifecycle",
+          "type": "imports",
+          "package": "lifecycle",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "purrr",
+          "type": "imports",
+          "package": "purrr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.1.0"
+        },
+        {
+          "ref": "stringr",
+          "type": "imports",
+          "package": "stringr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "tibble",
+          "type": "imports",
+          "package": "tibble",
+          "op": ">=",
+          "version": "3.0.0"
+        },
+        {
+          "ref": "tidyr",
+          "type": "imports",
+          "package": "tidyr",
+          "op": ">=",
+          "version": "1.0.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/broom",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.0.13"
+      },
+      "sources": [],
+      "target": "src/contrib/broom_1.0.13.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-28 17:21:48 UTC; windows",
+      "directpkg": true,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/boot",
+      "package": "boot",
+      "version": "1.3-32",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.0.0"
+        },
+        {
+          "ref": "graphics",
+          "type": "depends",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "depends",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/boot",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.3-32"
+      },
+      "sources": [],
+      "target": "src/contrib/boot_1.3-32.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-15 22:47:37 UTC; windows",
+      "directpkg": false,
+      "license": "Unlimited",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/MASS",
+      "package": "MASS",
+      "version": "7.3-66",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.4.0"
+        },
+        {
+          "ref": "grDevices",
+          "type": "depends",
+          "package": "grDevices",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "depends",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "depends",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "depends",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/MASS",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "7.3-66"
+      },
+      "sources": [],
+      "target": "src/contrib/MASS_7.3-66.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-28 13:06:56 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-2 | GPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/minqa",
+      "package": "minqa",
+      "version": "1.2.8",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["Rcpp"],
+      "deps": [
+        {
+          "ref": "Rcpp",
+          "type": "imports",
+          "package": "Rcpp",
+          "op": ">=",
+          "version": "0.9.10"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/minqa",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.2.8"
+      },
+      "sources": [],
+      "target": "src/contrib/minqa_1.2.8.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; x86_64-w64-mingw32; 2025-12-03 04:09:06 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-2",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": "GNU make"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/nlme",
+      "package": "nlme",
+      "version": "3.1-171",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["lattice"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.6.0"
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lattice",
+          "type": "imports",
+          "package": "lattice",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/nlme",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "3.1-171"
+      },
+      "sources": [],
+      "target": "src/contrib/nlme_3.1-171.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-28 14:03:28 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/nloptr",
+      "package": "nloptr",
+      "version": "2.2.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/nloptr",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "2.2.1"
+      },
+      "sources": [],
+      "target": "src/contrib/nloptr_2.2.1.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; x86_64-w64-mingw32; 2025-12-03 03:15:12 UTC; windows",
+      "directpkg": false,
+      "license": "LGPL (>= 3)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran",
+      "sysreqs": "cmake (>= 3.2.0) which is used only on Linux or\n        macOS systems when no system build of nlopt (>= 2.7.0) can be\n        found."
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/rbibutils",
+      "package": "rbibutils",
+      "version": "2.4.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.10"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "tools",
+          "type": "imports",
+          "package": "tools",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/rbibutils",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "2.4.1"
+      },
+      "sources": [],
+      "target": "src/contrib/rbibutils_2.4.1.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-28 13:06:56 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-2",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/Rdpack",
+      "package": "Rdpack",
+      "version": "2.6.6",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["rbibutils"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.15.0"
+        },
+        {
+          "ref": "methods",
+          "type": "depends",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "tools",
+          "type": "imports",
+          "package": "tools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rbibutils",
+          "type": "imports",
+          "package": "rbibutils",
+          "op": ">",
+          "version": "2.4"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/Rdpack",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "2.6.6"
+      },
+      "sources": [],
+      "target": "src/contrib/Rdpack_2.6.6.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-15 23:43:03 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/reformulas",
+      "package": "reformulas",
+      "version": "0.4.4",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["Matrix", "Rdpack"],
+      "deps": [
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Matrix",
+          "type": "imports",
+          "package": "Matrix",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Rdpack",
+          "type": "imports",
+          "package": "Rdpack",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/reformulas",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.4.4"
+      },
+      "sources": [],
+      "target": "src/contrib/reformulas_0.4.4.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-16 00:13:18 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/lmerTest",
+      "package": "lmerTest",
+      "version": "3.2-1",
+      "type": "installed",
+      "direct": true,
+      "binary": true,
+      "dependencies": ["lme4", "numDeriv", "MASS", "ggplot2", "reformulas"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.2.5"
+        },
+        {
+          "ref": "lme4",
+          "type": "depends",
+          "package": "lme4",
+          "op": ">=",
+          "version": "1.1-10"
+        },
+        {
+          "ref": "stats",
+          "type": "depends",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "depends",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "numDeriv",
+          "type": "imports",
+          "package": "numDeriv",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "MASS",
+          "type": "imports",
+          "package": "MASS",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "ggplot2",
+          "type": "imports",
+          "package": "ggplot2",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "reformulas",
+          "type": "imports",
+          "package": "reformulas",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/lmerTest",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "3.2-1"
+      },
+      "sources": [],
+      "target": "src/contrib/lmerTest_3.2-1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-28 15:03:52 UTC; windows",
+      "directpkg": true,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/numDeriv",
+      "package": "numDeriv",
+      "version": "2016.8-1.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.11.1"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/numDeriv",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "2016.8-1.1"
+      },
+      "sources": [],
+      "target": "src/contrib/numDeriv_2016.8-1.1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 00:31:10 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-2",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/limma",
+      "package": "limma",
+      "version": "3.66.0",
+      "type": "installed",
+      "direct": true,
+      "binary": true,
+      "dependencies": ["statmod"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.6.0"
+        },
+        {
+          "ref": "grDevices",
+          "type": "imports",
+          "package": "grDevices",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "statmod",
+          "type": "imports",
+          "package": "statmod",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/limma",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "3.66.0"
+      },
+      "sources": [],
+      "target": "src/contrib/limma_3.66.0.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; x86_64-w64-mingw32; 2026-02-27 07:25:12 UTC; windows",
+      "directpkg": true,
+      "license": "GPL (>=2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "bioc"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/statmod",
+      "package": "statmod",
+      "version": "1.5.2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.0.0"
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/statmod",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.5.2"
+      },
+      "sources": [],
+      "target": "src/contrib/statmod_1.5.2.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:49:20 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-2 | GPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/aod",
+      "package": "aod",
+      "version": "1.3.3",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.10"
+        },
+        {
+          "ref": "methods",
+          "type": "depends",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "depends",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/aod",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.3.3"
+      },
+      "sources": [],
+      "target": "src/contrib/aod_1.3.3.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-15 22:49:39 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/Biobase",
+      "package": "Biobase",
+      "version": "2.70.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["BiocGenerics"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.10"
+        },
+        {
+          "ref": "BiocGenerics",
+          "type": "depends",
+          "package": "BiocGenerics",
+          "op": ">=",
+          "version": "0.27.1"
+        },
+        {
+          "ref": "utils",
+          "type": "depends",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/Biobase",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "2.70.0"
+      },
+      "sources": [],
+      "target": "src/contrib/Biobase_2.70.0.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-03-17 07:54:56 UTC; windows",
+      "directpkg": false,
+      "license": "Artistic-2.0",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "bioc"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/BiocGenerics",
+      "package": "BiocGenerics",
+      "version": "0.56.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["generics"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.0.0"
+        },
+        {
+          "ref": "methods",
+          "type": "depends",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "depends",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "depends",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "depends",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "generics",
+          "type": "depends",
+          "package": "generics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/BiocGenerics",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.56.0"
+      },
+      "sources": [],
+      "target": "src/contrib/BiocGenerics_0.56.0.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2026-03-05 07:51:29 UTC; windows",
+      "directpkg": false,
+      "license": "Artistic-2.0",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "bioc"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/BiocParallel",
+      "package": "BiocParallel",
+      "version": "1.44.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["futile.logger", "snow", "codetools"],
+      "deps": [
+        {
+          "ref": "methods",
+          "type": "depends",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1.0"
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "futile.logger",
+          "type": "imports",
+          "package": "futile.logger",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "parallel",
+          "type": "imports",
+          "package": "parallel",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "snow",
+          "type": "imports",
+          "package": "snow",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "codetools",
+          "type": "imports",
+          "package": "codetools",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/BiocParallel",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.44.0"
+      },
+      "sources": [],
+      "target": "src/contrib/BiocParallel_1.44.0.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; x86_64-w64-mingw32; 2026-03-04 08:51:11 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-2 | GPL-3 | BSL-1.0",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "bioc",
+      "sysreqs": "C++11"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/bitops",
+      "package": "bitops",
+      "version": "1.1-0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/bitops",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.1-0"
+      },
+      "sources": [],
+      "target": "src/contrib/bitops_1.1-0.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-07-31 10:48:17 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/caTools",
+      "package": "caTools",
+      "version": "1.18.4",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["bitops"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.6.0"
+        },
+        {
+          "ref": "bitops",
+          "type": "imports",
+          "package": "bitops",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/caTools",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.18.4"
+      },
+      "sources": [],
+      "target": "src/contrib/caTools_1.18.4.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:47:20 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/colorspace",
+      "package": "colorspace",
+      "version": "2.1-3",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.0.0"
+        },
+        {
+          "ref": "methods",
+          "type": "depends",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grDevices",
+          "type": "imports",
+          "package": "grDevices",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/colorspace",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "2.1-3"
+      },
+      "sources": [],
+      "target": "src/contrib/colorspace_2.1-3.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:47:21 UTC; windows",
+      "directpkg": false,
+      "license": "BSD_3_clause + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/corpcor",
+      "package": "corpcor",
+      "version": "1.6.10",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.0.2"
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/corpcor",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.6.10"
+      },
+      "sources": [],
+      "target": "src/contrib/corpcor_1.6.10.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 00:33:34 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 3)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/cowplot",
+      "package": "cowplot",
+      "version": "1.2.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["ggplot2", "gtable", "rlang", "scales"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.5.0"
+        },
+        {
+          "ref": "ggplot2",
+          "type": "imports",
+          "package": "ggplot2",
+          "op": ">=",
+          "version": "3.5.2"
+        },
+        {
+          "ref": "grid",
+          "type": "imports",
+          "package": "grid",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "gtable",
+          "type": "imports",
+          "package": "gtable",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grDevices",
+          "type": "imports",
+          "package": "grDevices",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "scales",
+          "type": "imports",
+          "package": "scales",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/cowplot",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.2.0"
+      },
+      "sources": [],
+      "target": "src/contrib/cowplot_1.2.0.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-12-03 04:51:27 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-2",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/Deriv",
+      "package": "Deriv",
+      "version": "4.3.5",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["Rcpp"],
+      "deps": [
+        {
+          "ref": "Rcpp",
+          "type": "depends",
+          "package": "Rcpp",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.5"
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/Deriv",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "4.3.5"
+      },
+      "sources": [],
+      "target": "src/contrib/Deriv_4.3.5.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-15 23:43:18 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 3)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/doBy",
+      "package": "doBy",
+      "version": "4.7.2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["boot", "broom", "cowplot", "Deriv", "dplyr", "forecast", "ggplot2", "MASS", "Matrix", "modelr", "rlang", "purrr", "tibble", "tidyr"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.2.0"
+        },
+        {
+          "ref": "methods",
+          "type": "depends",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "boot",
+          "type": "imports",
+          "package": "boot",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "broom",
+          "type": "imports",
+          "package": "broom",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "cowplot",
+          "type": "imports",
+          "package": "cowplot",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Deriv",
+          "type": "imports",
+          "package": "Deriv",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "dplyr",
+          "type": "imports",
+          "package": "dplyr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "forecast",
+          "type": "imports",
+          "package": "forecast",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "ggplot2",
+          "type": "imports",
+          "package": "ggplot2",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "MASS",
+          "type": "imports",
+          "package": "MASS",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Matrix",
+          "type": "imports",
+          "package": "Matrix",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "modelr",
+          "type": "imports",
+          "package": "modelr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "purrr",
+          "type": "imports",
+          "package": "purrr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "tibble",
+          "type": "imports",
+          "package": "tibble",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "tidyr",
+          "type": "imports",
+          "package": "tidyr",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/doBy",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "4.7.2"
+      },
+      "sources": [],
+      "target": "src/contrib/doBy_4.7.2.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-16 03:43:35 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/EnvStats",
+      "package": "EnvStats",
+      "version": "3.1.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["MASS", "ggplot2", "nortest"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.5.0"
+        },
+        {
+          "ref": "MASS",
+          "type": "imports",
+          "package": "MASS",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "ggplot2",
+          "type": "imports",
+          "package": "ggplot2",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "nortest",
+          "type": "imports",
+          "package": "nortest",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/EnvStats",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "3.1.0"
+      },
+      "sources": [],
+      "target": "src/contrib/EnvStats_3.1.0.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-16 00:40:47 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 3)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/fANCOVA",
+      "package": "fANCOVA",
+      "version": "0.6-1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/fANCOVA",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.6-1"
+      },
+      "sources": [],
+      "target": "src/contrib/fANCOVA_0.6-1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 00:45:14 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/forecast",
+      "package": "forecast",
+      "version": "9.0.2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["colorspace", "fracdiff", "generics", "ggplot2", "lmtest", "magrittr", "nnet", "Rcpp", "timeDate", "urca", "withr", "zoo"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.1.0"
+        },
+        {
+          "ref": "colorspace",
+          "type": "imports",
+          "package": "colorspace",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "fracdiff",
+          "type": "imports",
+          "package": "fracdiff",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "generics",
+          "type": "imports",
+          "package": "generics",
+          "op": ">=",
+          "version": "0.1.2"
+        },
+        {
+          "ref": "ggplot2",
+          "type": "imports",
+          "package": "ggplot2",
+          "op": ">=",
+          "version": "3.4.0"
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lmtest",
+          "type": "imports",
+          "package": "lmtest",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "magrittr",
+          "type": "imports",
+          "package": "magrittr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "nnet",
+          "type": "imports",
+          "package": "nnet",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "parallel",
+          "type": "imports",
+          "package": "parallel",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Rcpp",
+          "type": "imports",
+          "package": "Rcpp",
+          "op": ">=",
+          "version": "0.12.4"
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "timeDate",
+          "type": "imports",
+          "package": "timeDate",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "urca",
+          "type": "imports",
+          "package": "urca",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "withr",
+          "type": "imports",
+          "package": "withr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "zoo",
+          "type": "imports",
+          "package": "zoo",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/forecast",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "9.0.2"
+      },
+      "sources": [],
+      "target": "src/contrib/forecast_9.0.2.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-16 01:09:41 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/formatR",
+      "package": "formatR",
+      "version": "1.14",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.2.3"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/formatR",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.14"
+      },
+      "sources": [],
+      "target": "src/contrib/formatR_1.14.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-15 22:49:19 UTC; windows",
+      "directpkg": false,
+      "license": "GPL",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/fracdiff",
+      "package": "fracdiff",
+      "version": "1.5-4",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/fracdiff",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.5-4"
+      },
+      "sources": [],
+      "target": "src/contrib/fracdiff_1.5-4.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:47:20 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/futile.logger",
+      "package": "futile.logger",
+      "version": "1.4.9",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["lambda.r", "futile.options"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.0.0"
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lambda.r",
+          "type": "imports",
+          "package": "lambda.r",
+          "op": ">=",
+          "version": "1.1.0"
+        },
+        {
+          "ref": "futile.options",
+          "type": "imports",
+          "package": "futile.options",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/futile.logger",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.4.9"
+      },
+      "sources": [],
+      "target": "src/contrib/futile.logger_1.4.9.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-16 00:15:00 UTC; windows",
+      "directpkg": false,
+      "license": "LGPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/futile.options",
+      "package": "futile.options",
+      "version": "1.0.1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.8.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/futile.options",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.0.1"
+      },
+      "sources": [],
+      "target": "src/contrib/futile.options_1.0.1.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 00:34:16 UTC; windows",
+      "directpkg": false,
+      "license": "LGPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/gplots",
+      "package": "gplots",
+      "version": "3.3.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["gtools", "caTools", "KernSmooth"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.0"
+        },
+        {
+          "ref": "gtools",
+          "type": "imports",
+          "package": "gtools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "caTools",
+          "type": "imports",
+          "package": "caTools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "KernSmooth",
+          "type": "imports",
+          "package": "KernSmooth",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/gplots",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "3.3.0"
+      },
+      "sources": [],
+      "target": "src/contrib/gplots_3.3.0.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-15 23:43:03 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-2",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/gtools",
+      "package": "gtools",
+      "version": "3.9.5",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "methods",
+          "type": "depends",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "depends",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "depends",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/gtools",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "3.9.5"
+      },
+      "sources": [],
+      "target": "src/contrib/gtools_3.9.5.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:47:18 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-2",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/KernSmooth",
+      "package": "KernSmooth",
+      "version": "2.23-27",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.5.0"
+        },
+        {
+          "ref": "stats",
+          "type": "depends",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/KernSmooth",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "2.23-27"
+      },
+      "sources": [],
+      "target": "src/contrib/KernSmooth_2.23-27.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:47:19 UTC; windows",
+      "directpkg": false,
+      "license": "Unlimited",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/lambda.r",
+      "package": "lambda.r",
+      "version": "1.2.4",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["formatR"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.0.0"
+        },
+        {
+          "ref": "formatR",
+          "type": "imports",
+          "package": "formatR",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/lambda.r",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.2.4"
+      },
+      "sources": [],
+      "target": "src/contrib/lambda.r_1.2.4.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-09-15 23:43:53 UTC; windows",
+      "directpkg": false,
+      "license": "LGPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/lmtest",
+      "package": "lmtest",
+      "version": "0.9-40",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["zoo"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.0.0"
+        },
+        {
+          "ref": "stats",
+          "type": "depends",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "zoo",
+          "type": "depends",
+          "package": "zoo",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/lmtest",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "0.9-40"
+      },
+      "sources": [],
+      "target": "src/contrib/lmtest_0.9-40.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; x86_64-w64-mingw32; 2025-12-03 04:16:02 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-2 | GPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/matrixStats",
+      "package": "matrixStats",
+      "version": "1.5.0",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.4.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/matrixStats",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.5.0"
+      },
+      "sources": [],
+      "target": "src/contrib/matrixStats_1.5.0.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:47:18 UTC; windows",
+      "directpkg": false,
+      "license": "Artistic-2.0",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/modelr",
+      "package": "modelr",
+      "version": "0.1.11",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["broom", "magrittr", "purrr", "rlang", "tibble", "tidyr", "tidyselect", "vctrs"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.2"
+        },
+        {
+          "ref": "broom",
+          "type": "imports",
+          "package": "broom",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "magrittr",
+          "type": "imports",
+          "package": "magrittr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "purrr",
+          "type": "imports",
+          "package": "purrr",
+          "op": ">=",
+          "version": "0.2.2"
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": ">=",
+          "version": "1.0.6"
+        },
+        {
+          "ref": "tibble",
+          "type": "imports",
+          "package": "tibble",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "tidyr",
+          "type": "imports",
+          "package": "tidyr",
+          "op": ">=",
+          "version": "0.8.0"
+        },
+        {
+          "ref": "tidyselect",
+          "type": "imports",
+          "package": "tidyselect",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "vctrs",
+          "type": "imports",
+          "package": "vctrs",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/modelr",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.1.11"
+      },
+      "sources": [],
+      "target": "src/contrib/modelr_0.1.11.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 03:44:33 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/mvtnorm",
+      "package": "mvtnorm",
+      "version": "1.4-2",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.5.0"
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/mvtnorm",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.4-2"
+      },
+      "sources": [],
+      "target": "src/contrib/mvtnorm_1.4-2.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:47:20 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-2",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/nnet",
+      "package": "nnet",
+      "version": "7.3-21",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.0.0"
+        },
+        {
+          "ref": "stats",
+          "type": "depends",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "depends",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/nnet",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "7.3-21"
+      },
+      "sources": [],
+      "target": "src/contrib/nnet_7.3-21.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-15 22:47:18 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-2 | GPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/nortest",
+      "package": "nortest",
+      "version": "1.0-4",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/nortest",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.0-4"
+      },
+      "sources": [],
+      "target": "src/contrib/nortest_1.0-4.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 00:31:51 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/pbkrtest",
+      "package": "pbkrtest",
+      "version": "0.5.5",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["lme4", "broom", "dplyr", "MASS", "numDeriv", "Matrix", "doBy"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.2.0"
+        },
+        {
+          "ref": "lme4",
+          "type": "depends",
+          "package": "lme4",
+          "op": ">=",
+          "version": "1.1.31"
+        },
+        {
+          "ref": "broom",
+          "type": "imports",
+          "package": "broom",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "dplyr",
+          "type": "imports",
+          "package": "dplyr",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "MASS",
+          "type": "imports",
+          "package": "MASS",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "numDeriv",
+          "type": "imports",
+          "package": "numDeriv",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Matrix",
+          "type": "imports",
+          "package": "Matrix",
+          "op": ">=",
+          "version": "1.2.3"
+        },
+        {
+          "ref": "doBy",
+          "type": "imports",
+          "package": "doBy",
+          "op": ">=",
+          "version": "4.6.22"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/pbkrtest",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.5.5"
+      },
+      "sources": [],
+      "target": "src/contrib/pbkrtest_0.5.5.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-12-03 06:14:47 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/plyr",
+      "package": "plyr",
+      "version": "1.8.9",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["Rcpp"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.1.0"
+        },
+        {
+          "ref": "Rcpp",
+          "type": "imports",
+          "package": "Rcpp",
+          "op": ">=",
+          "version": "0.11.0"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/plyr",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.8.9"
+      },
+      "sources": [],
+      "target": "src/contrib/plyr_1.8.9.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:31:03 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/remaCor",
+      "package": "remaCor",
+      "version": "0.0.20",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["ggplot2", "mvtnorm", "reshape2", "Rcpp", "EnvStats", "Rdpack"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.6.0"
+        },
+        {
+          "ref": "ggplot2",
+          "type": "depends",
+          "package": "ggplot2",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "depends",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "mvtnorm",
+          "type": "imports",
+          "package": "mvtnorm",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grid",
+          "type": "imports",
+          "package": "grid",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "reshape2",
+          "type": "imports",
+          "package": "reshape2",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "compiler",
+          "type": "imports",
+          "package": "compiler",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Rcpp",
+          "type": "imports",
+          "package": "Rcpp",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "EnvStats",
+          "type": "imports",
+          "package": "EnvStats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Rdpack",
+          "type": "imports",
+          "package": "Rdpack",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/remaCor",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "0.0.20"
+      },
+      "sources": [],
+      "target": "src/contrib/remaCor_0.0.20.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-16 01:12:43 UTC; windows",
+      "directpkg": false,
+      "license": "Artistic-2.0",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/reshape2",
+      "package": "reshape2",
+      "version": "1.4.5",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["plyr", "Rcpp", "stringr"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.1"
+        },
+        {
+          "ref": "plyr",
+          "type": "imports",
+          "package": "plyr",
+          "op": ">=",
+          "version": "1.8.1"
+        },
+        {
+          "ref": "Rcpp",
+          "type": "imports",
+          "package": "Rcpp",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stringr",
+          "type": "imports",
+          "package": "stringr",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/reshape2",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.4.5"
+      },
+      "sources": [],
+      "target": "src/contrib/reshape2_1.4.5.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-16 01:09:38 UTC; windows",
+      "directpkg": false,
+      "license": "MIT + file LICENSE",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/RhpcBLASctl",
+      "package": "RhpcBLASctl",
+      "version": "0.23-42",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/RhpcBLASctl",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "0.23-42"
+      },
+      "sources": [],
+      "target": "src/contrib/RhpcBLASctl_0.23-42.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:39:29 UTC; windows",
+      "directpkg": false,
+      "license": "AGPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/snow",
+      "package": "snow",
+      "version": "0.4-4",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.13.1"
+        },
+        {
+          "ref": "utils",
+          "type": "depends",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/snow",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "0.4-4"
+      },
+      "sources": [],
+      "target": "src/contrib/snow_0.4-4.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; ; 2025-11-01 00:33:36 UTC; windows",
+      "directpkg": false,
+      "license": "GPL",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/timeDate",
+      "package": "timeDate",
+      "version": "4052.112",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": [],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.6.0"
+        },
+        {
+          "ref": "methods",
+          "type": "depends",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/timeDate",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "4052.112"
+      },
+      "sources": [],
+      "target": "src/contrib/timeDate_4052.112.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-08-22 01:31:37 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/urca",
+      "package": "urca",
+      "version": "1.3-4",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["nlme"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "2.0.0"
+        },
+        {
+          "ref": "methods",
+          "type": "depends",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "nlme",
+          "type": "imports",
+          "package": "nlme",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/urca",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.3-4"
+      },
+      "sources": [],
+      "target": "src/contrib/urca_1.3-4.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.2",
+      "built": "R 4.5.2; x86_64-w64-mingw32; 2025-12-03 04:16:05 UTC; windows",
+      "directpkg": false,
+      "license": "GPL (>= 2)",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/variancePartition",
+      "package": "variancePartition",
+      "version": "1.40.2",
+      "type": "installed",
+      "direct": true,
+      "binary": true,
+      "dependencies": ["ggplot2", "limma", "BiocParallel", "MASS", "pbkrtest", "lmerTest", "Matrix", "iterators", "gplots", "corpcor", "reformulas", "matrixStats", "RhpcBLASctl", "reshape2", "gtools", "remaCor", "fANCOVA", "aod", "scales", "Rdpack", "rlang", "lme4", "Biobase"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "4.3.0"
+        },
+        {
+          "ref": "ggplot2",
+          "type": "depends",
+          "package": "ggplot2",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "limma",
+          "type": "depends",
+          "package": "limma",
+          "op": ">=",
+          "version": "3.62.2"
+        },
+        {
+          "ref": "BiocParallel",
+          "type": "depends",
+          "package": "BiocParallel",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "MASS",
+          "type": "imports",
+          "package": "MASS",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "pbkrtest",
+          "type": "imports",
+          "package": "pbkrtest",
+          "op": ">=",
+          "version": "0.4-4"
+        },
+        {
+          "ref": "lmerTest",
+          "type": "imports",
+          "package": "lmerTest",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Matrix",
+          "type": "imports",
+          "package": "Matrix",
+          "op": ">=",
+          "version": "1.4.0"
+        },
+        {
+          "ref": "iterators",
+          "type": "imports",
+          "package": "iterators",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "gplots",
+          "type": "imports",
+          "package": "gplots",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "corpcor",
+          "type": "imports",
+          "package": "corpcor",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "reformulas",
+          "type": "imports",
+          "package": "reformulas",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "matrixStats",
+          "type": "imports",
+          "package": "matrixStats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "RhpcBLASctl",
+          "type": "imports",
+          "package": "RhpcBLASctl",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "reformulas",
+          "type": "imports",
+          "package": "reformulas",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "reshape2",
+          "type": "imports",
+          "package": "reshape2",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "gtools",
+          "type": "imports",
+          "package": "gtools",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "remaCor",
+          "type": "imports",
+          "package": "remaCor",
+          "op": ">=",
+          "version": "0.0.15"
+        },
+        {
+          "ref": "fANCOVA",
+          "type": "imports",
+          "package": "fANCOVA",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "aod",
+          "type": "imports",
+          "package": "aod",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "scales",
+          "type": "imports",
+          "package": "scales",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Rdpack",
+          "type": "imports",
+          "package": "Rdpack",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "rlang",
+          "type": "imports",
+          "package": "rlang",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lme4",
+          "type": "imports",
+          "package": "lme4",
+          "op": ">=",
+          "version": "2.0-1"
+        },
+        {
+          "ref": "grDevices",
+          "type": "imports",
+          "package": "grDevices",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "Biobase",
+          "type": "imports",
+          "package": "Biobase",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "methods",
+          "type": "imports",
+          "package": "methods",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "stats",
+          "type": "imports",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": false,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/variancePartition",
+        "RemotePkgPlatform": "*",
+        "RemoteSha": "1.40.2"
+      },
+      "sources": [],
+      "target": "src/contrib/variancePartition_1.40.2.tar.gz",
+      "platform": "*",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; ; 2026-03-20 06:05:13 UTC; windows",
+      "directpkg": true,
+      "license": "GPL-2",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "bioc"
+    },
+    {
+      "ref": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/zoo",
+      "package": "zoo",
+      "version": "1.9-1",
+      "type": "installed",
+      "direct": false,
+      "binary": true,
+      "dependencies": ["lattice"],
+      "deps": [
+        {
+          "ref": "R",
+          "type": "depends",
+          "package": "R",
+          "op": ">=",
+          "version": "3.1.0"
+        },
+        {
+          "ref": "stats",
+          "type": "depends",
+          "package": "stats",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "utils",
+          "type": "imports",
+          "package": "utils",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "graphics",
+          "type": "imports",
+          "package": "graphics",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "grDevices",
+          "type": "imports",
+          "package": "grDevices",
+          "op": "",
+          "version": ""
+        },
+        {
+          "ref": "lattice",
+          "type": "imports",
+          "package": "lattice",
+          "op": ">=",
+          "version": "0.20-27"
+        }
+      ],
+      "vignettes": false,
+      "needscompilation": true,
+      "metadata": {
+        "RemoteType": "installed",
+        "RemotePkgRef": "installed::C:\\Users\\Kallo004\\AppData\\Local\\Programs\\R\\R-4.5.1\\library/zoo",
+        "RemotePkgPlatform": "x86_64-w64-mingw32",
+        "RemoteSha": "1.9-1"
+      },
+      "sources": [],
+      "target": "src/contrib/zoo_1.9-1.tar.gz",
+      "platform": "x86_64-w64-mingw32",
+      "rversion": "R 4.5.3",
+      "built": "R 4.5.3; x86_64-w64-mingw32; 2026-09-28 14:03:32 UTC; windows",
+      "directpkg": false,
+      "license": "GPL-2 | GPL-3",
+      "dep_types": ["Depends", "Imports", "LinkingTo"],
+      "params": [],
+      "install_args": [],
+      "repotype": "cran"
+    }
+  ]
+}
