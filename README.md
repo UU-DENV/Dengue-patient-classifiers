@@ -1,6 +1,9 @@
 # Dengue-patient-classifiers
 
-This repository contains the codes used to a) Classify the pediatric dengue patients into three disease phases based on their plasma protein LFQ values using two types of classifiers (see below) and b) Derive a directional relationship between plasma protein LFQ values and clinical variables using a mixed linear model.
+This repository contains the codes used to 
+a) Classify the pediatric dengue patients into three disease phases based on their plasma protein LFQ values using two types of classifiers (see below)
+
+b) Derive a directional relationship between plasma protein LFQ values and clinical variables using a mixed linear model.
 
 It is linked to the medRXIV preprint
 
