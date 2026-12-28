@@ -1,6 +1,8 @@
 # Dengue-patient-classifiers
 
-This repository contains the codes used to analyze whether plasma peptide quantities can be used to classify dengue patients into various disease states and is linked to the medRXIV preprint
+This repository contains the codes used to a) Classify the pediatric dengue patients into three disease phases based on their plasma protein LFQ values using two types of classifiers (see below) and b) Derive a directional relationship between plasma protein LFQ values and clinical variables using a mixed linear model.
+
+It is linked to the medRXIV preprint
 
 Shamorkina, T. M., Nteak, S. K., Lay, S., Kallor, A. A., Ly, S., Duong,V., ... & Snijder, J. (2026). Plasma proteomics identifies early markers of endothelial and inflammatory activation associated with dengue disease severity in children. Medrxiv.
 
