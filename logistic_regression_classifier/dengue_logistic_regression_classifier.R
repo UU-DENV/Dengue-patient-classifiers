@@ -9,12 +9,18 @@ FEATURE_SET    <- "all"           # "panel": paper's selection rule, re-applied 
                                   #   (HP_SUB: BH p < 0.05, DF_DHF: p < 0.01, AP_RP: all proteins)
                                   # "all":   all proteins
 USE_COVARIATES <- FALSE           # add age, sex, day of fever (not valid for AP_RP)
+USE_CLINICAL_LABS <- FALSE        # add clinical and laboratory signs (DF_DHF only: not recorded for
+                                  #   subclinical cases): admission (D0) platelet count (log2) and
+                                  #   hematocrit, vascular leakage (0/1) and DENV RNAemia (-Ct)
+LAB_VARS <- c("Platelets_log2", "Hematocrit", "Vascular_leakage", "RNAemia")   # subset to change the set
 
 ## command-line override (for SLURM):  Rscript script.R DF_DHF [all|panel] [covs]
+##   add 'labs' after the feature set for the clinical labs, e.g.  Rscript script.R DF_DHF panel labs
 .args <- commandArgs(trailingOnly = TRUE)
 if (length(.args) >= 1) CLASSIFICATION_TYPE <- .args[1]
 if (length(.args) >= 2) FEATURE_SET         <- .args[2]
 if (length(.args) >= 3) USE_COVARIATES      <- tolower(.args[3]) %in% c("covs", "true", "1")
+if (length(.args) >= 3) USE_CLINICAL_LABS   <- "labs" %in% tolower(.args[-(1:2)])
 FEATURE_SET <- tolower(trimws(FEATURE_SET))
 if (!FEATURE_SET %in% c("all", "panel"))
   stop("FEATURE_SET must be 'all' or 'panel', got '", FEATURE_SET, "'")
@@ -30,9 +36,10 @@ N_CORES        <- as.integer(Sys.getenv("SLURM_CPUS_PER_TASK",          # outer 
                                         max(1, parallel::detectCores() - 1)))  # (always 1 on Windows)
 SEED           <- 2026
 
-LFQ_FILE      <- "20260120_LFQ_DENV_AP_RP.csv"
-COHORT_FILE   <- "cohort_data_dengue_latest.csv"
-OUTPUT_PREFIX <- paste0("LR_", CLASSIFICATION_TYPE, "_", FEATURE_SET, if (USE_COVARIATES) "_covs" else "")
+LFQ_FILE      <- "../../dengue_latest_versions/20260120_LFQ_DENV_AP_RP.csv"
+COHORT_FILE   <- "../../dengue_latest_versions/cohort_data_dengue_latest.csv"
+OUTPUT_PREFIX <- paste0("LR_", CLASSIFICATION_TYPE, "_", FEATURE_SET, if (USE_COVARIATES) "_covs" else "",
+                        if (USE_CLINICAL_LABS) "_labs" else "")
 OUT_DIR       <- "results_LR"
 BASE_SIZE     <- 40               # 40 + 19 in matches the v1 figures; use 14 + 7 in for screen
 FIG_IN        <- 19
@@ -65,7 +72,12 @@ load_task <- function(type) {
   lfq$Subject <- trimws(as.character(lfq$Subject))
   cohort <- read.csv(COHORT_FILE, sep = ";", colClasses = "character") %>%
     transmute(Subject = trimws(Subject), Age = as.numeric(Age),
-              male = as.integer(trimws(Sex) == "M"), DoF = parse_day_of_fever(Day_of_fever))
+              male = as.integer(trimws(Sex) == "M"), DoF = parse_day_of_fever(Day_of_fever),
+              plt_D0 = suppressWarnings(as.numeric(sub(",", ".", Platelet_count_D0, fixed = TRUE))),
+              hct_D0 = suppressWarnings(as.numeric(sub(",", ".", Hematocrit_D0, fixed = TRUE))),
+              leak   = ifelse(toupper(trimws(Vascular_leakage)) %in% c("Y", "YES", "1"), 1,
+                       ifelse(toupper(trimws(Vascular_leakage)) %in% c("N", "NO", "0"), 0, NA)),
+              ct     = suppressWarnings(as.numeric(sub(",", ".", Viral_load, fixed = TRUE))))   # Ct, as in the mixed model
   w <- lfq %>%
     filter(Group %in% spec$groups) %>%
     mutate(class = trimws(.data[[spec$col]])) %>%
@@ -75,7 +87,7 @@ load_task <- function(type) {
     pivot_wider(names_from = Genes, values_from = v) %>%
     left_join(cohort, by = "Subject")
   if (any(is.na(w$Age))) warning(sum(is.na(w$Age)), " samples have no cohort record")
-  genes <- setdiff(names(w), c("Subject", "Group", "class", "Age", "male", "DoF"))
+  genes <- setdiff(names(w), c("Subject", "Group", "class", "Age", "male", "DoF", "plt_D0", "hct_D0", "leak", "ct"))
   n_dof_na <- sum(is.na(w$DoF))
   if (type != "AP_RP" && n_dof_na)               # used by covariate models and the baseline
     message("Day of fever missing for ", n_dof_na, " samples -> set to 0 ",
@@ -83,7 +95,11 @@ load_task <- function(type) {
   list(X = as.matrix(w[, genes]), y = factor(w$class, levels = spec$levels),
        id = w$Subject, levels = spec$levels,
        C = as.matrix(data.frame(Age = w$Age, male = w$male,
-                                DoF = ifelse(is.na(w$DoF), 0, w$DoF))))
+                                DoF = ifelse(is.na(w$DoF), 0, w$DoF))),
+       ## clinical/laboratory signs; platelets log2-transformed (right-skewed counts);
+       ## RNAemia = -Ct, so higher = more virus (lower Ct = more virus)
+       Clab = as.matrix(data.frame(Platelets_log2 = log2(w$plt_D0), Hematocrit = w$hct_D0,
+                                   Vascular_leakage = w$leak, RNAemia = -w$ct)[, LAB_VARS, drop = FALSE]))
 }
 
 ##PREPROCESSING
@@ -181,7 +197,11 @@ summarise_perf <- function(y, p, levels, thr, label, id) {
 }
 empty_warning <- function(nz, label) {
   e <- sum(nz == 0)
-  if (e > 0) warning(sprintf(paste0("%s: elastic net kept NO proteins in %d of %d folds (%.0f%%). ",
+  if (e > 0 && (USE_COVARIATES || USE_CLINICAL_LABS))   # unpenalised terms still predict
+    warning(sprintf(paste0("%s: elastic net kept NO proteins in %d of %d folds (%.0f%%). Those patients ",
+                    "were predicted from the unpenalised covariate/clinical terms alone, i.e. the proteins ",
+                    "added nothing in those folds."), label, e, length(nz), 100 * e / length(nz)), call. = FALSE)
+  else if (e > 0) warning(sprintf(paste0("%s: elastic net kept NO proteins in %d of %d folds (%.0f%%). ",
                      "Those patients received a constant prediction; the AUROC mostly reflects ",
                      "the absence of a model, not a weak model. Report as 'no stable model'."),
                      label, e, length(nz), 100 * e / length(nz)), call. = FALSE)
@@ -233,13 +253,19 @@ nested_lopo <- function(X, y, id, C = NULL, verbose = TRUE) {
 
 ##MAIN
 message("ELASTIC NET | ", CLASSIFICATION_TYPE, " | features: ", FEATURE_SET,
-        " | covariates: ", USE_COVARIATES)
+        " | covariates: ", USE_COVARIATES, " | clinical labs: ", USE_CLINICAL_LABS)
 if (USE_COVARIATES && CLASSIFICATION_TYPE == "AP_RP")
   stop("Covariates are not meaningful for AP_RP: each patient contributes both phases, ",
        "and day of fever defines the phases.")
+if (USE_CLINICAL_LABS && CLASSIFICATION_TYPE != "DF_DHF")
+  stop("Clinical labs are only valid for DF_DHF: platelet count and hematocrit were not recorded ",
+       "for subclinical cases, and a patient's AP and RP samples share one admission value.")
 tk <- load_task(CLASSIFICATION_TYPE)
+if (USE_CLINICAL_LABS && anyNA(tk$Clab))
+  stop(sum(!complete.cases(tk$Clab)), " samples lack one or more clinical variables (", paste(LAB_VARS, collapse = ", "), ")")
 X <- tk$X; y <- tk$y; id <- tk$id; L <- tk$levels
 C <- if (USE_COVARIATES) tk$C else NULL
+if (USE_CLINICAL_LABS) C <- cbind(C, tk$Clab)    # labs appended after any covariates; unpenalised
 message(length(unique(id)), " patients, ", nrow(X), " samples, ", ncol(X), " proteins; ",
         paste(names(table(y)), table(y), sep = " = ", collapse = ", "))
 
@@ -252,7 +278,7 @@ perf$median_proteins_kept <- median(lopo$n_nonzero)
 
 ##Hold-out split (patient level, stratified by class pattern)
 hold <- NULL
-if (RUN_HOLDOUT) {
+if (RUN_HOLDOUT) tryCatch({                       # a failed split is reported, not fatal
   set.seed(SEED)                                   # same split as the RF script
   message("Hold-out split ...")
   pat <- tapply(as.character(y), id, function(v) paste(sort(unique(v)), collapse = "+"))
@@ -266,7 +292,10 @@ if (RUN_HOLDOUT) {
   final_tr <- train_model(X[tr, ], droplevels(y[tr]), Ctr, id[tr])
   p_te <- predict_model(final_tr, X[te, ], Cte)
   nz_tr <- n_nonzero(final_tr)
-  if (nz_tr == 0) warning("Hold-out: the model trained on the training split kept NO proteins - ",
+  if (nz_tr == 0 && !is.null(C)) warning("Hold-out: the model trained on the training split kept NO proteins - ",
+                                        "test patients are predicted from the covariate/clinical terms alone.",
+                                        call. = FALSE)
+  else if (nz_tr == 0) warning("Hold-out: the model trained on the training split kept NO proteins - ",
                           "every test patient gets the same prediction (test AUROC = 0.5 by construction).",
                           call. = FALSE)
   pt <- summarise_perf(y[tr], inner$pred, L, thr, "Train", id[tr])
@@ -276,7 +305,12 @@ if (RUN_HOLDOUT) {
   ps$empty_model_folds <- as.integer(nz_tr == 0); ps$median_proteins_kept <- nz_tr
   perf <- rbind(pt, ps, perf)
   hold <- list(tr = tr, te = te, p_tr = inner$pred, p_te = p_te)
-}
+}, error = function(e) message(
+  "Hold-out split SKIPPED - the model could not be fitted on the smaller hold-out training set (",
+  conditionMessage(e), ").",
+  if (USE_CLINICAL_LABS) paste0(" With clinical signs, vascular leakage separates the classes almost ",
+    "perfectly in such small subsets, so its unpenalised coefficient cannot be estimated."),
+  " The nested LOPO-CV results above are unaffected."))
 num <- sapply(perf, is.numeric); perf[num] <- round(perf[num], 3)
 print(perf, row.names = FALSE)
 write.csv(perf, file.path(OUT_DIR, paste0(OUTPUT_PREFIX, "_performance.csv")), row.names = FALSE)
@@ -286,6 +320,12 @@ if (CLASSIFICATION_TYPE != "AP_RP") {             # baseline for the supplementa
   p_cov <- cov_only_lopo(tk$C, y, id)
   write.csv(data.frame(patient = id, sample_class = y, p_LOPO = p_cov),
             file.path(OUT_DIR, paste0(CLASSIFICATION_TYPE, "_covariates_only_lopo_predictions.csv")),
+            row.names = FALSE)
+}
+if (USE_CLINICAL_LABS) {                          # labs-only baseline for the supplementary figure
+  p_lab <- cov_only_lopo(tk$Clab, y, id)
+  write.csv(data.frame(patient = id, sample_class = y, p_LOPO = p_lab),
+            file.path(OUT_DIR, paste0(CLASSIFICATION_TYPE, "_labs_only_lopo_predictions.csv")),
             row.names = FALSE)
 }
 
@@ -363,7 +403,7 @@ save_fig(p_roc, "roc")
 ##(Gini importance exists only for tree models; for a penalised logistic model the
 ##magnitude of the standardised coefficient is the direct equivalent. Signs are
 ##kept in the *_coefficients.csv file.)
-top <- imp %>% filter(!Feature %in% c("Age", "male", "DoF")) %>%       # proteins only
+top <- imp %>% filter(!Feature %in% c("Age", "male", "DoF", colnames(tk$Clab))) %>%   # proteins only
   mutate(Importance = abs(Coefficient)) %>% arrange(desc(Importance)) %>% head(20)
 if (nrow(top) > 0) {
   top$Feature <- factor(top$Feature, rev(top$Feature))
